@@ -1,0 +1,4 @@
+pywin32
+requests
+winsdk
+curl_cffi
